@@ -1,0 +1,1 @@
+drop user usuario2@localhost;
